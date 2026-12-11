@@ -3,7 +3,7 @@
   "version": "0.2.10",
   "description": "Convert images in an Obsidian vault to WebP.",
   "main": "main.js",
-  "packageManager": "pnpm@12.25.1",
+  "packageManager": "pnpm@12.27.0",
   "scripts": {
     "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
     "check": "biome check .",
