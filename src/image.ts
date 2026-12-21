@@ -1,9 +1,5 @@
 export type ResizeMode =
-  | "none"
-  | "long-edge"
-  | "short-edge"
-  | "width"
-  | "height";
+  "none" | "long-edge" | "short-edge" | "width" | "height";
 
 export interface ConvertOptions {
   resizeMode: ResizeMode;
